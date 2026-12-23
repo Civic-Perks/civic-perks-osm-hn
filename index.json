@@ -4,54 +4,63 @@
   "iso": "HN",
   "name": "Honduras"
  },
- "at": "2026-12-07T01:09:50Z",
+ "at": "2026-12-23T08:34:48Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 33778,
+ "count": 33794,
  "parts": [
   {
    "file": "places/part-0001.json",
    "count": 12331,
-   "bytes": 899735,
+   "bytes": 899790,
    "south": 12.892,
-   "north": 14.4563
+   "north": 14.4562
   },
   {
    "file": "places/part-0002.json",
-   "count": 12691,
-   "bytes": 899790,
-   "south": 14.4562,
-   "north": 15.4858
+   "count": 12692,
+   "bytes": 899795,
+   "south": 14.4561,
+   "north": 15.4855
   },
   {
    "file": "places/part-0003.json",
-   "count": 8756,
-   "bytes": 619045,
-   "south": 15.4857,
+   "count": 8771,
+   "bytes": 620267,
+   "south": 15.4855,
    "north": 17.4079
   }
  ],
- "bytes": 2418570,
+ "bytes": 2419852,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
-  "count": 6530,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 6533,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 6530,
-    "bytes": 477783,
+    "count": 6533,
+    "bytes": 477987,
     "south": 12.9753,
     "north": 17.4056
    }
   ],
-  "bytes": 477783,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 477987
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T08:34:48Z",
+  "count": 422,
+  "routes": 1,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-hn",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 5453
+ "cells": 5419
 }

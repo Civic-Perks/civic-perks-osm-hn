@@ -4,8 +4,9 @@ The named places and the cities of **Honduras** (HN), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 33,778 places in 3 part(s) of this repository
-- 6,530 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 33,794 places in 3 part(s) of this repository
+- 6,533 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 422 transport stops and 1 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **20 cities**, **306 towns** and 6,204 smaller settlements, 6,530 rows in all:
+The cities and towns this repository names — **20 cities**, **306 towns** and 6,207 smaller settlements, 6,533 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
